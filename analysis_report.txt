@@ -1,0 +1,76 @@
+Analyzing subtrackr...                                          
+
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/core/theme/app_theme.dart:36:9 • deprecated_member_use
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/core/theme/app_theme.dart:122:9 • deprecated_member_use
+warning • Unused import: '../../core/constants/app_constants.dart' • lib/data/datasources/subscription_local_datasource.dart:3:8 • unused_import
+warning • Unused import: '../../core/utils/date_utils.dart' • lib/data/repositories/subscription_repository_impl.dart:1:8 • unused_import
+warning • The value of the local variable 'remoteSubscriptions' isn't used • lib/data/repositories/subscription_repository_impl.dart:27:17 • unused_local_variable
+  error • The argument type 'Map<String, dynamic>?' can't be assigned to the parameter type 'Map<String, Object>?'.  • lib/data/services/analytics_service.dart:10:21 • argument_type_not_assignable
+   info • Use 'const' with the constructor to improve performance • lib/data/services/cancellation_helper_service.dart:31:16 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/cancellation_helper_service.dart:49:16 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/cancellation_helper_service.dart:67:14 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/cancellation_helper_service.dart:88:14 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/deal_service.dart:25:7 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/deal_service.dart:31:7 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/deal_service.dart:39:7 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/deal_service.dart:45:7 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/deal_service.dart:53:7 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/deal_service.dart:59:7 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/deal_service.dart:83:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/data/services/deal_service.dart:91:11 • prefer_const_constructors
+   info • The imported package 'timezone' isn't a dependency of the importing package • lib/data/services/notification_service.dart:3:8 • depend_on_referenced_packages
+   info • The imported package 'timezone' isn't a dependency of the importing package • lib/data/services/notification_service.dart:4:8 • depend_on_referenced_packages
+  error • The named parameter 'settings' is required, but there's no corresponding argument • lib/data/services/notification_service.dart:35:31 • missing_required_argument
+  error • Too many positional arguments: 0 expected, but 1 found • lib/data/services/notification_service.dart:36:7 • extra_positional_arguments_could_be_named
+  error • The named parameter 'id' is required, but there's no corresponding argument • lib/data/services/notification_service.dart:103:31 • missing_required_argument
+  error • The named parameter 'notificationDetails' is required, but there's no corresponding argument • lib/data/services/notification_service.dart:103:31 • missing_required_argument
+  error • The named parameter 'scheduledDate' is required, but there's no corresponding argument • lib/data/services/notification_service.dart:103:31 • missing_required_argument
+  error • Too many positional arguments: 0 expected, but 5 found • lib/data/services/notification_service.dart:104:7 • extra_positional_arguments_could_be_named
+  error • The named parameter 'uiLocalNotificationDateInterpretation' isn't defined • lib/data/services/notification_service.dart:110:7 • undefined_named_parameter
+  error • Undefined name 'UILocalNotificationDateInterpretation' • lib/data/services/notification_service.dart:111:11 • undefined_identifier
+warning • The value of the field '_purchases' isn't used • lib/data/services/premium_service.dart:10:31 • unused_field
+  error • The function 'StateNotifierProvider' isn't defined • lib/presentation/providers/dashboard_provider.dart:44:27 • undefined_function
+  error • Classes can only extend other classes • lib/presentation/providers/dashboard_provider.dart:49:33 • extends_non_class
+  error • Too many positional arguments: 0 expected, but 1 found • lib/presentation/providers/dashboard_provider.dart:52:47 • extra_positional_arguments
+  error • Undefined name 'state' • lib/presentation/providers/dashboard_provider.dart:57:5 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/dashboard_provider.dart:57:13 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/dashboard_provider.dart:73:7 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/dashboard_provider.dart:73:15 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/dashboard_provider.dart:81:7 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/dashboard_provider.dart:81:15 • undefined_identifier
+  error • Classes can only extend other classes • lib/presentation/providers/subscription_provider.dart:11:36 • extends_non_class
+  error • Too many positional arguments: 0 expected, but 1 found • lib/presentation/providers/subscription_provider.dart:22:13 • extra_positional_arguments
+  error • Undefined name 'state' • lib/presentation/providers/subscription_provider.dart:27:5 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/subscription_provider.dart:30:7 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/subscription_provider.dart:32:7 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/subscription_provider.dart:41:7 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/subscription_provider.dart:50:7 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/subscription_provider.dart:57:36 • undefined_identifier
+  error • Undefined name 'state' • lib/presentation/providers/subscription_provider.dart:69:7 • undefined_identifier
+  error • The function 'StateNotifierProvider' isn't defined • lib/presentation/providers/subscription_provider.dart:75:5 • undefined_function
+warning • Duplicate import • lib/presentation/screens/add_subscription_screen.dart:13:8 • duplicate_import
+warning • Duplicate import • lib/presentation/screens/add_subscription_screen.dart:14:8 • duplicate_import
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/add_subscription_screen.dart:107:28 • prefer_const_constructors
+   info • Don't use 'BuildContext's across async gaps • lib/presentation/screens/add_subscription_screen.dart:127:28 • use_build_context_synchronously
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/presentation/screens/add_subscription_screen.dart:230:15 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/presentation/screens/add_subscription_screen.dart:269:21 • deprecated_member_use
+warning • Unused import: '../../core/utils/date_utils.dart' • lib/presentation/screens/calendar_screen.dart:4:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/calendar_screen.dart:81:66 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/presentation/screens/calendar_screen.dart:93:30 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/dashboard_screen.dart:139:43 • deprecated_member_use
+warning • Unused import: 'add_subscription_screen.dart' • lib/presentation/screens/onboarding_screen.dart:5:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/onboarding_screen.dart:141:57 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/premium_screen.dart:45:47 • deprecated_member_use
+   info • 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre • lib/presentation/screens/settings_screen.dart:99:25 • deprecated_member_use
+   info • 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre • lib/presentation/screens/settings_screen.dart:100:25 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/subscription_detail_screen.dart:101:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/subscription_detail_screen.dart:102:40 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/screens/subscription_detail_screen.dart:170:66 • deprecated_member_use
+warning • The value of the local variable 'percentage' isn't used • lib/presentation/widgets/charts/spending_chart.dart:92:13 • unused_local_variable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/widgets/common/empty_state.dart:28:60 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/widgets/common/subscription_card.dart:63:56 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/widgets/common/subscription_card.dart:81:46 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/widgets/common/subscription_card.dart:102:60 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/widgets/common/subscription_card.dart:118:43 • deprecated_member_use
+  error • The name 'MyApp' isn't a class • test/widget_test.dart:16:35 • creation_with_non_type
+
